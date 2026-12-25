@@ -1,4 +1,4 @@
-Caltech-101 CNN Classifier & Webcam ROI Capture / Face Detection
+Caltech-101 CNN Classifier & Webcam ROI Capture 
 ================================================================
 
 
