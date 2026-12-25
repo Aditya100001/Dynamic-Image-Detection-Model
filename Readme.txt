@@ -1,15 +1,17 @@
 Caltech-101 CNN Classifier & Webcam ROI Capture / Face Detection
 ================================================================
 
+
+Download the Caltech101 Dataset in the same location as the .ipynb file
+https://www.kaggle.com/datasets/imbikramsaha/caltech-101?resource=download
+
+Caltech101.zip -> Unzip it in the same location 
+ANN.ipynb -> run after installing the dependencies -> OpenCV , Keras, Tensorflow , Numpy, Matplotlib
+
 A small computer vision and deep learning workspace combining:
 - A Keras/TensorFlow Convolutional Neural Network (CNN) trained on grayscale Caltech-101 images (Notebook cells)
 - An interactive OpenCV webcam capture and center-crop utility (Notebook cell 54)
 - A real-time webcam frontal face detector using OpenCV Haar Cascades (Computer Vision Part.py + haarcascade_frontalface_default.xml)
-
-Files
------
-Caltech101.zip -> Unzip it in the same location 
-ANN.ipynb -> run after installing the dependencies -> OpenCV , Keras, Tensorflow , Numpy, Matplotlib
 
 Training & Evaluation Summary (Cell 44)
 ---------------------------------------
