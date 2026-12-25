@@ -16,7 +16,7 @@ A small computer vision and deep learning workspace combining:
 - An interactive OpenCV webcam capture and center-crop utility (Notebook cell 54)
 - A real-time webcam frontal face detector using OpenCV Haar Cascades (Computer Vision Part.py + haarcascade_frontalface_default.xml)
 
-Training & Evaluation Summary (Cell 44)
+Training & Evaluation Summary (Increased since last compute)
 ---------------------------------------
 
 * Dataset split reported by generator: 7,101 training images and 1,726 validation images across 97 classes (validation_split=0.2, color_mode='grayscale', class_mode='sparse')
