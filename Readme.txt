@@ -8,13 +8,8 @@ A small computer vision and deep learning workspace combining:
 
 Files
 -----
-
-* Jupyter Notebook (source: 10)
-  - Cell 44: Trains a grayscale CNN on 101_ObjectCategories (64x64, 5 epochs), saves the model to C:\Users\adity\OneDrive\Documents\a, and evaluates validation/test accuracy.
-  - Cell 55: Loads the saved model, runs inference on C:\Users\adity\OneDrive\Documents\croppedimage.jpg, and plots the prediction with matplotlib.
-  - Cell 54: Opens the webcam (cv2.VideoCapture(0)), draws a toggleable ROI guide, saves captures/crops, and contains a second cv2 block that crops captured_image.jpg to croppedimage.jpg.
-* Computer Vision Part.py: Captures live webcam frames, converts them to grayscale, runs CascadeClassifier.detectMultiScale, and draws blue bounding boxes around detected faces.
-* haarcascade_frontalface_default.xml: Pre-trained OpenCV Haar Cascade XML (24x24, 25 stages, AdaBoost frontal face detector, Intel License Agreement).
+Caltech101.zip -> Unzip it in the same location 
+ANN.ipynb -> run after installing the dependencies -> OpenCV , Keras, Tensorflow , Numpy, Matplotlib
 
 Training & Evaluation Summary (Cell 44)
 ---------------------------------------
@@ -57,10 +52,3 @@ Press 'q' to quit.
 3. Train & Predict (Notebook Cells 44 & 55)
 Run Cell 44 to train and export the SavedModel, then run Cell 55 to classify croppedimage.jpg.
 
-Known Issues & Portability Notes
---------------------------------
-
-* Hardcoded Windows paths: base_dir, model save/load paths, captured_image.jpg, croppedimage.jpg, and the cascade XML path are Windows-specific (C:\...).
-* Missing import in Cell 55: ImageDataGenerator is used in Cell 55 without being imported in that cell (it relies on prior notebook execution state).
-* Color-mode mismatch in Cell 55 class lookup: train_data in Cell 55 uses color_mode='rgb' (8,827 images across 97 classes), whereas model inference uses color_mode='grayscale'.
-* Cell 54 state & cleanup: Pressing 'p' before 'c' raises a NameError because captured_image is only defined on 'c'; cap.release() and cv2.destroyAllWindows() are also duplicated.
