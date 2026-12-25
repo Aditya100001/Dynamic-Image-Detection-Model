@@ -7,6 +7,9 @@ https://www.kaggle.com/datasets/imbikramsaha/caltech-101?resource=download
 
 Caltech101.zip -> Unzip it in the same location 
 ANN.ipynb -> run after installing the dependencies -> OpenCV , Keras, Tensorflow , Numpy, Matplotlib
+Click on the First Cell -> Wait for it to create the model
+Click on Second Cell to Capture Image by pressing "c" -> Press q once to crop and q again to save 
+Click on Third Cell after the image has been cropped
 
 A small computer vision and deep learning workspace combining:
 - A Keras/TensorFlow Convolutional Neural Network (CNN) trained on grayscale Caltech-101 images (Notebook cells)
